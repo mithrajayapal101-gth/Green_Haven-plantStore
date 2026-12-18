@@ -1,0 +1,184 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Monstera",
+      "category": "Indoor",
+      "price": 499,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Indoor_Monstera_deliciosa.jpg/960px-Indoor_Monstera_deliciosa.jpg",
+      "description": "A beautiful tropical plant with large green leaves.",
+      "care": "Keep in indirect sunlight and water when the soil is dry."
+    },
+    {
+      "id": "2",
+      "name": "Snake Plant",
+      "category": "Indoor",
+      "price": 349,
+      "image": "/images/snake.png",
+      "description": "A low-maintenance plant with upright green leaves.",
+      "care": "Water occasionally and keep in indirect sunlight."
+    },
+    {
+      "id": "3",
+      "name": "Money Plant",
+      "category": "Indoor",
+      "price": 249,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Money_plant_%28Epipremnum_aureum%29_1.jpg/960px-Money_plant_%28Epipremnum_aureum%29_1.jpg",
+      "description": "A beautiful trailing plant perfect for home decoration.",
+      "care": "Keep in indirect sunlight and water regularly."
+    },
+    {
+      "id": "4",
+      "name": "ZZ Plant",
+      "category": "Indoor",
+      "price": 599,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Zamioculcas_zamiifolia_%28ZZ_plant%29_in_white_ceramic_planter.jpg/500px-Zamioculcas_zamiifolia_%28ZZ_plant%29_in_white_ceramic_planter.jpg",
+      "description": "An elegant indoor plant with glossy green leaves.",
+      "care": "Water sparingly and avoid direct sunlight."
+    },
+    {
+      "id": "5",
+      "name": "Areca Palm",
+      "category": "Outdoor",
+      "price": 799,
+      "image": "/images/areca.jpg",
+      "description": "A tropical palm that adds greenery to your space.",
+      "care": "Provide bright filtered sunlight and regular watering."
+    },
+    {
+      "id": "6",
+      "name": "Bamboo Plant",
+      "category": "Outdoor",
+      "price": 449,
+      "image": "/images/bamboo.webp",
+      "description": "A graceful green plant suitable for gardens.",
+      "care": "Keep the soil moist and provide suitable sunlight."
+    },
+    {
+      "id": "7",
+      "name": "Croton",
+      "category": "Outdoor",
+      "price": 399,
+      "image": "/images/croton.jpg",
+      "description": "A colourful plant with vibrant decorative leaves.",
+      "care": "Provide bright light and regular watering."
+    },
+    {
+      "id": "8",
+      "name": "Fern",
+      "category": "Outdoor",
+      "price": 299,
+      "image": "/images/fern.webp",
+      "description": "A lush green plant with delicate leaves.",
+      "care": "Keep in partial shade and maintain moist soil."
+    },
+    {
+      "id": "9",
+      "name": "Aloe Vera",
+      "category": "Succulents",
+      "price": 199,
+      "image": "/images/aloe.webp",
+      "description": "An easy-to-grow succulent with thick green leaves.",
+      "care": "Provide bright sunlight and water sparingly."
+    },
+    {
+      "id": "10",
+      "name": "Jade Plant",
+      "category": "Succulents",
+      "price": 299,
+      "image": "/images/jade.jpg",
+      "description": "A charming succulent with small rounded leaves.",
+      "care": "Keep in bright light and avoid overwatering."
+    },
+    {
+      "id": "11",
+      "name": "Echeveria",
+      "category": "Succulents",
+      "price": 349,
+      "image": "/images/echeveria.webp",
+      "description": "A compact succulent with beautiful rosette leaves.",
+      "care": "Provide bright sunlight and well-drained soil."
+    },
+    {
+      "id": "12",
+      "name": "Haworthia",
+      "category": "Succulents",
+      "price": 249,
+      "image": "/images/haworthia.webp",
+      "description": "A small decorative succulent with patterned leaves.",
+      "care": "Keep in bright indirect light and water occasionally."
+    },
+    {
+      "id": "13",
+      "name": "Peace Lily",
+      "category": "Flowering",
+      "price": 599,
+      "image": "/images/plily.webp",
+      "description": "An elegant plant with beautiful white flowers.",
+      "care": "Keep in indirect sunlight and maintain moist soil."
+    },
+    {
+      "id": "14",
+      "name": "Anthurium",
+      "category": "Flowering",
+      "price": 699,
+      "image": "/images/anthuriam.jpg",
+      "description": "A tropical flowering plant with vibrant blooms.",
+      "care": "Provide indirect sunlight and moderate watering."
+    },
+    {
+      "id": "15",
+      "name": "Rose Plant",
+      "category": "Flowering",
+      "price": 399,
+      "image": "/images/rose.jpg",
+      "description": "A classic flowering plant with beautiful fragrant roses.",
+      "care": "Provide direct sunlight and regular watering."
+    },
+    {
+      "id": "16",
+      "name": "Orchid",
+      "category": "Flowering",
+      "price": 899,
+      "image": "/images/orchid.webp",
+      "description": "An elegant flowering plant with delicate blooms.",
+      "care": "Keep in indirect sunlight and use well-drained growing medium."
+    },
+    {
+      "id": "17",
+      "name": "Golden Barrel Cactus",
+      "category": "Cactus",
+      "price": 349,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Echinocactus_grusonii_flower.jpg",
+      "description": "A round cactus with beautiful golden spines.",
+      "care": "Provide bright sunlight and minimal watering."
+    },
+    {
+      "id": "18",
+      "name": "Bunny Ear Cactus",
+      "category": "Cactus",
+      "price": 299,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Opuntia_microdasys_in_pot.jpg/960px-Opuntia_microdasys_in_pot.jpg",
+      "description": "A cute cactus with distinctive ear-shaped pads.",
+      "care": "Keep in bright sunlight and water sparingly."
+    },
+    {
+      "id": "19",
+      "name": "Moon Cactus",
+      "category": "Cactus",
+      "price": 449,
+      "image": "/images/moon-cactus.webp",
+      "description": "A colourful cactus perfect for small spaces.",
+      "care": "Provide bright indirect sunlight and occasional watering."
+    },
+    {
+      "id": "20",
+      "name": "Fairy Castle Cactus",
+      "category": "Cactus",
+      "price": 399,
+      "image": "/images/fairycactus.avif",
+      "description": "A unique cactus with castle-shaped stems.",
+      "care": "Keep in bright light and avoid overwatering."
+    }
+  ]
+}

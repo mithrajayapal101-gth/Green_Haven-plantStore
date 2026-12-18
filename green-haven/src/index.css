@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background-color:#F7F5EC;
+    color:#294936;
+}
+
+h1,h2,h3,h4,h5,h6{
+    font-family:'Playfair Display',serif;
+}
+
+a{
+    text-decoration:none;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+.btn-success{
+    background-color:#294936;
+    border-color:#294936;
+}
+
+.btn-success:hover{
+    background-color:#53734D;
+    border-color:#53734D;
+}
+
+.text-success{
+    color:#53734D!important;
+}
